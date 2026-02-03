@@ -93,8 +93,8 @@ const PaymentVideoPage = () => {
           style={{ position: 'relative', paddingTop: '216.2962962962963%' }}
         >
           <iframe 
-            id="panda-c5dae6b0-3ec1-42ad-9daa-1ad5432883d6" 
-            src="https://player-vz-35d0a572-7e6.tv.pandavideo.com.br/embed/?v=c5dae6b0-3ec1-42ad-9daa-1ad5432883d6" 
+            id="panda-82bb5601-05b2-4e24-886a-e469a880226a" 
+            src="https://player-vz-a11b5e43-1b7.tv.pandavideo.com.br/embed/?v=82bb5601-05b2-4e24-886a-e469a880226a" 
             style={{ border: 'none', position: 'absolute', top: 0, left: 0, width: '100%', height: '100%' }} 
             allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture" 
             allowFullScreen={true}
